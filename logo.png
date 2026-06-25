@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/e6dc04f9b3.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="cursor"></div>
+        <div class="nav">
+            <div class="swap">STUDIO NAMMA</div>
+            <div class="swap">DARK MODE</div>
+            <div class="swap menu">OPEN</div>
+            <div class="swap">LET'S TALK</div>
+        </div>
+        <div class="upperscreen">
+            <div class="menuscreen">
+                <div class="nav-col">
+                    <div class="nav-col-divs">
+                        <video src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMG5sc3B2enc3M2NlZnIwNWMzem01cWhjeGhyejIzMDY0NW9rZ3VseSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/N0L3yeyNkXfck/giphy.gif"></video>
+                        <p>HOME</p>
+                    </div>
+                    <div class="nav-col-divs">
+                        <video src=""></video>
+                        <p>WORK</p>
+                    </div>
+                    <div class="nav-col-divs">
+                        <video src=""></video>
+                        <p>SERVICES</p>
+                    </div>
+                    <div class="nav-col-divs">
+                        <video src=""></video>
+                        <p>APPROACH</p>
+                    </div>
+                </div>
+                <div class="nav-col">
+                    <div class="nav-col-divs">
+                        <!-- <video src=""></video>
+                        <p></p> -->
+                    </div>
+                    <div class="nav-col-divs">
+                        <video src=""></video>
+                        <p>STUDIO</p>
+                    </div>
+                    <div class="nav-col-divs">
+                        <video src=""></video>
+                        <p>PLAN</p>
+                    </div>
+                    <div class="nav-col-divs">
+                        <video src=""></video>
+                        <p>NEWS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main">
+            <video class="cursor_video" src="cursor_video.mp4" autoplay muted loop></video>
+            
+            <div class="section-1">
+                
+                <p class="large-text">WE THINK</p>
+                <p class="large-text">CRAFT AND</p>
+                <p class="large-text">DESIGN</p>
+            </div>
+            <div class="section-2">
+                <video src="studionamma_video.mp4" class="sec2video" autoplay muted loop></video>
+            </div>
+            <div class="section-3">
+                <p class="small-text">CREATIVE STUDIO BUILDING PREMIUM BRAND</p>
+                <p class="semi-large-text">IT’S NEVER “JUST A WEBSITE.”</p>
+                <p class="semi-large-text">EVERY 
+                    <span class="underline" id="detail">
+                        DETAIL
+                        <img class="detail-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d143844e199c5fe25893c6_Details%201.webp" alt="">
+                        <img class="detail-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d14384921ac39670293bad_Details2.webp" alt="">
+                        <img class="detail-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d14384e95f535d6ce77d4f_Details3.webp" alt="">
+                        <img class="detail-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d14384e6539b091e5c0c8b_Details4.webp" alt="">
+                        <img class="detail-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d14384b8a083b5d518278d_Details5.webp" alt="">
+                    </span>
+                     MATTERS.</p>
+                <p class="semi-large-text">WE CRAFT DIGITAL EXPERIENCES.</p>
+                <p class="semi-large-text">YOUR DESIGN. OUR OBSESSION.</p>
+                <p class="semi-large-text">YOUR BRAND. OUR 
+                    <span class="underline" id="playground">
+                        PLAYGROUND
+                        <img class="playground-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d1446a128c7643746e47f9_Playground1.webp" alt="">
+                        <img class="playground-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d1446a83ac058871c1ccfc_Playground2.webp" alt="">
+                        <img class="playground-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d1446a3ce130a222671480_Playground3.webp" alt="">
+                        <img class="playground-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d1446a796dfc08d400d6ea_Playground4.webp" alt="">
+                        <img class="playground-img" src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68d1446a8736b633433d00f9_Playground5.webp" alt="">
+                    </span>.
+                </p>
+            </div>
+            <div class="section-4">
+                <p class="small-text left-side">SELECTED PROJECTS</p>
+                <p class="large-text">PLAYGROUND</p>
+            </div>
+            <div class="section-5">
+                <div class="section-5-div">
+                    <img src="https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68bb0be00336912e360b324f_main%20case%20cover%20matera%20(1)-p-1600.webp" alt="">
+                    <video src="matera-highlight-2.mp4"  muted loop></video>
+                </div>
+                <div class="section-5-div">
+                    <img src="https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68bae5b9f22246585fe911d0_chance-cover-desktop.webp" alt="">
+                    <video src="chance-cover.mp4"  muted loop></video>
+                </div>
+                <div class="section-5-div">
+                    <img src="https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68beb68ead192a24f9ad4372_silvr%20case%20cover%20(1).webp" alt="">
+                    <video src="silvr-highlight.mp4"  muted loop></video>
+                </div>
+                <div class="section-5-div">
+                    <img src="https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68bb1c497ad001257f2e727f_intramuros-cover-case-home%20(1).webp" alt="">
+                    <video src="intramuros-highlight.mp4"  muted loop></video>
+                </div>
+            </div>
+            <div class="section-6">
+                <p class="left-side small-text">SERVICES</p>
+                <div class="services">
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68bef694221ab31dc7a0898e_Home-artdirection-transcode.webm" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">ART DIRECTION</p>
+                        <p class="service-small-text">STORYTELLING</p>
+                    </div>
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68bef76a17912168bc67811f_Home-branding-transcode.webm" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">BRANDING</p>
+                        <p class="service-small-text">IDENTITY</p>
+                    </div>
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68bef7ea54539b4433a39276_Webflow-home-transcode.webm" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">WEBFLOW</p>
+                        <p class="service-small-text">INTEGRATION</p>
+                    </div>
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68bef86a1717db6af24e06f2_UI-UX-Home-transcode.webm" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">UI/UX DESIGNG</p>
+                        <p class="service-small-text">WIREFRAMES</p>
+                    </div>
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F69f31d237bb976aa6e0bc834_Scene-1_webm.webm" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">GSAP ANIMATIONS</p>
+                        <p class="service-small-text">TRANSITIONS</p>
+                    </div>
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68df9e1b94554da67438cec0_Ads-service-homeV3-transcode.mp4" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">ADVERTISING</p>
+                        <p class="service-small-text">CREATEIVE ADS</p>
+                    </div>
+                    <div class="service-div">
+                        <div class="service-video-div">
+                            <video src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68befca9c05567e63bc4d4a0_seo%20content%20home-transcode.webm" autoplay muted loop></video>
+                        </div>
+                        <p class="service-text">SEO & CONTENT</p>
+                        <p class="service-small-text">RANKING</p>
+                    </div>
+                </div>
+                <div class="see-all">
+                    <p>SEE ALL </p>
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                </div>
+            </div>
+            <div class="section-7">
+                <img src="https://imgs.search.brave.com/2mdg2_4k_Pnyq97I5TtLXGDOgNYiLTk9KfiPLePwYck/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iYW5x/dWUubWVpbGxldXJ0/YXV4LmNvbS9pbWFn/ZXMvZ3VpZGUtYmFu/cXVlL2xvZ29zL2xv/Z28tcW9udG8ucG5n" alt="">
+                <img src="https://imgs.search.brave.com/UY4nSz5ueiMnkTBM7I5K8mIpGN3cOR9oKB3u_hDYUb8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy85/LzljL0xvZ29fTWF0/ZXJhXzIwMjUucG5n" alt="">
+                <img src="https://cdn.prod.website-files.com/6155b8373b8e8c838c39bf8a/680b93f0ed9b81489be813ab_chance.png" alt="">
+                <img src="https://cdn.prod.website-files.com/664dc8b6bc52b504509197f0/666359b62de955b9aa4d2ddb_64868958b0d3ba04534cc3b3_Silvr_logo_black.png" alt="">
+                <img src="https://cdn.healthtechalpha.com/static/startup_data_images/54010.png" alt="">
+            </div>
+            <div class="section-8">
+                <img src="logo.png" alt="">
+            </div>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
